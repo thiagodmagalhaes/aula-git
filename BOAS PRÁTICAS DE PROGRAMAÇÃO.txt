@@ -1,0 +1,27 @@
+Boas práticas demonstradas / por que isso é nível sênior
+
+Separation of concerns: cada função tem responsabilidade clara.
+
+Defesa contra schema drift: safe selects e drops apenas se existirem.
+
+Logging apropriado: mensagens informativas, warnings e erros com contexto.
+
+Tipagem e docstrings: tornam o código auto-documentado e mais fácil de manter.
+
+Preparação para testes: funções puras (inputs → outputs) facilitam mocks e testes unitários.
+
+Flexibilidade: parâmetros para normalização, saída, paths e configurações.
+
+
+
+Quero que você analise e reescreva o código abaixo para o nível de um desenvolvedor **sênior**.  
+Regras para a reescrita:
+1. Organize em funções bem definidas, com responsabilidades únicas e nomes claros.  
+2. Adicione **docstrings** e comentários explicativos em cada etapa.  
+3. Aplique **boas práticas de PySpark/Python** (uso correto de `col`, `when`, `withColumn`, checagem de colunas antes de operações, etc).  
+4. Adicione **tratamento robusto de erros** (try/except com mensagens claras).  
+5. Remova repetições desnecessárias e crie funções auxiliares reutilizáveis.  
+6. Garanta legibilidade e clareza para facilitar manutenção.  
+7. Ao final, explique detalhadamente cada parte do código, como se estivesse fazendo uma revisão de código para um time.  
+
+Aqui está o código para ser adaptado:
